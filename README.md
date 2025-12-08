@@ -12,3 +12,6 @@ https://github.com/Gagan1910-dev/chatbot_backend
 https://chatbot-frontend-phta.vercel.app/
 
 This parent repository links to both codebases as required in the assignment.
+admin login
+username-admin@example.com
+pass-admin123
